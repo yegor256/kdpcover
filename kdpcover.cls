@@ -31,7 +31,7 @@
 
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{kdpcover}
-[2026-11-27 03.08.45 Cover for Kindle Direct Publishing books]
+[2026-12-01 17.48.29 Cover for Kindle Direct Publishing books]
 
 
 
